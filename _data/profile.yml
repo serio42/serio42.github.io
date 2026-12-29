@@ -1,17 +1,17 @@
-primary_name: "Jakob Sommer"
+primary_name: "Jakob L. Sommer"
 secondary_name: ""
 navbar_name: "Jakob Sommer"
 
 positions:
-- name: Academic researcher
-- name: Rheinische friedrich wilhelms universität bonn
+- name: Academic Researcher
+- name: Rheinische Friedrich Wilhelms Universität Bonn
   logo: /assets/images/badges/UNI_Bonn_Logo_Standard_RZ_Office.jpg # Logo is optional
 
 
 email: "jakob_sommer@gmx.de"
 # cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
+gscholar:  # This is an example, replace it with your own Google Scholar ID
+github: 
 # twitter: your_twitter_id  # Do not include the '@' symbol
 # linkedin: your-linked-in-id
 # orcid: 0000-0000-0000-0000
